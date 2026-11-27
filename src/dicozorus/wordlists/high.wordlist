@@ -331,6 +331,7 @@
 "zm/index.php","HIGH","1","SQL_INJECTION","PHP","https://nvd.nist.gov/vuln/detail/CVE-2024-51482"
 ## }}}
 ## {{{ DIRECTORY_TRAVERSAL
+"admin/plugin/store/download","HIGH","1","DIRECTORY_TRAVERSAL","","https://nvd.nist.gov/vuln/detail/CVE-2026-55224"
 "abton/spaw2/dialogs/dialog.php","HIGH","1","DIRECTORY_TRAVERSAL","PHP","https://github.com/advisories/GHSA-q72h-v4jg-pwvv"
 "actions/entree.php","HIGH","1","DIRECTORY_TRAVERSAL","PHP","https://www.cve.org/CVERecord?id=CVE-2025-1035"
 "admin/actions/logs/logs/stream","HIGH","1","DIRECTORY_TRAVERSAL","","https://www.exploit-db.com/exploits/52241"
@@ -340,6 +341,8 @@
 "api/BetterImageGallery/imagehandler","HIGH","1","DIRECTORY_TRAVERSAL","","https://nvd.nist.gov/vuln/detail/CVE-2025-28367"
 "api/get-browser-snapshot","HIGH","1","DIRECTORY_TRAVERSAL","","https://nvd.nist.gov/vuln/detail/CVE-2024-40422"
 "api/open_file","HIGH","1","DIRECTORY_TRAVERSAL","","https://nvd.nist.gov/vuln/detail/CVE-2024-6250"
+"api/2.0/mlflow/model-versions/create","CRITICAL","1","RCE","","https://nvd.nist.gov/vuln/detail/CVE-2025-11201"
+"api/2.0/mlflow/registered-models/create","CRITICAL","1","RCE","","https://nvd.nist.gov/vuln/detail/CVE-2025-11201"
 "awcuser/cgi-bin/vcs_access_file.cgi","HIGH","1","DIRECTORY_TRAVERSAL","CGI","https://nvd.nist.gov/vuln/detail/CVE-2020-11798"
 "bea_wls_deployment_internal/DeploymentService","HIGH","1","DIRECTORY_TRAVERSAL","","https://www.thezdi.com/blog/2019/9/16/patch-analysis-examining-a-missing-dot-dot-in-oracle-weblogic"
 "%C0%AE%C0%AE%C0%AF","HIGH","1","DIRECTORY_TRAVERSAL","","https://www.trustwave.com/en-us/resources/security-resources/security-advisories/?fid=18822"
@@ -521,6 +524,8 @@
 "XmlPeek.aspx","HIGH","1","ARBITRARY_FILE_READ","CSHARP","https://nvd.nist.gov/vuln/detail/CVE-2020-8982"
 ## }}}
 ## {{{ ARBITRARY_FILE_UPLOAD
+"Apriso/webservices/1.1/operation.svc/UploadFile","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://nvd.nist.gov/vuln/detail/CVE-2025-6204"
+"rps/obs7/rpsfile/upload","HIGH","1","ARBITRARY_FILE_UPLOAD","JAVA","https://nvd.nist.gov/vuln/detail/CVE-2026-105134"
 "acp/core/files.upload-script.php","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://www.exploit-db.com/exploits/52165"
 "adama/adama/downloadService","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://github.com/h13nh04ng/CVE-2024-55457-PoC"
 "admin/elfinder/elfinder-cke.html","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://smaranchand.com.np/2022/01/organization-vendor-application-security/"
@@ -528,6 +533,7 @@
 "admin/uploads.php","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://nvd.nist.gov/vuln/detail/CVE-2022-25487"
 "allmanage.cgi","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://www.cvedetails.com/cve/CVE-2000-0435/"
 "api/content/","HIGH","1","ARBITRARY_FILE_UPLOAD","JAVA","https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-26352"
+"api/files/","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://nvd.nist.gov/vuln/detail/CVE-2026-27483"
 "api/file/formimage","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://nvd.nist.gov/vuln/detail/CVE-2024-0352"
 "api/thumbnail","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://nvd.nist.gov/vuln/detail/CVE-2024-2863"
 "api/upload","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://nvd.nist.gov/vuln/detail/CVE-2025-52691"
@@ -569,6 +575,7 @@
 "lot/admin/ajax.php","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://www.exploit-db.com/exploits/51860"
 "MagicInfo/servlet/SWUpdateFileUploader","HIGH","1","ARBITRARY_FILE_UPLOAD","JAVA","https://nvd.nist.gov/vuln/detail/cve-2025-4632"
 "main/inc/lib/javascript/bigupload/inc/bigUpload.php","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://nvd.nist.gov/vuln/detail/CVE-2023-4220"
+"melis/MelisCmsSlider/MelisCmsSliderDetails/saveDetailsForm","CRITICAL","1","RCE","PHP","https://nvd.nist.gov/vuln/detail/CVE-2025-10353"
 "modules/Rubrics/rubrics_visualise_saveAjax.php","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://nvd.nist.gov/vuln/detail/CVE-2023-45878"
 "modules/spaw2/dialogs/dialog.php","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://sourceforge.net/p/spaw/news/"
 "OA_HTML/BneOfflineLOVService","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://nvd.nist.gov/vuln/detail/CVE-2022-21587"
@@ -596,6 +603,7 @@
 "uploads/elfinder/elfinder-cke.html","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://smaranchand.com.np/2022/01/organization-vendor-application-security/"
 "v1/app/writeFileSync","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://nvd.nist.gov/vuln/detail/CVE-2024-36858"
 "wp-admin/async-upload.php","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://nvd.nist.gov/vuln/detail/CVE-2024-6366"
+"wp-content/plugins/cysteme-finder/php/connector.php","HIGH","3","ARBITRARY_FILE_UPLOAD","PHP","https://exploit-db.com/exploits/40295"
 "wp-json/slider-future/v1/upload-image/","HIGH","1","ARBITRARY_FILE_UPLOAD","PHP","https://nvd.nist.gov/vuln/detail/CVE-2026-1405"
 "zm_cms/spaw2/dialogs/dialog.php","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://sourceforge.net/p/spaw/news/"
 "zm_cms/spaw/dialogs/dialog.php","HIGH","1","ARBITRARY_FILE_UPLOAD","","https://sourceforge.net/p/spaw/news/"
