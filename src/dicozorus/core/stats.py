@@ -9,8 +9,8 @@ class DicozorusStats:
     Implement the **stats** subcommand.
     """
     def __init__(self, args):
-        # pylint: disable=unused-argument
-        # Keep the args argument to simplify Commands' logic
+        self.list_categories = args.list_categories
+        self.list_tags = args.list_tags
         self.wordlist = DicozorusWordlist() 
         self.wordlist.load()
 
@@ -26,6 +26,7 @@ class DicozorusStats:
                            INFO: 0,
                            UNRANKED: 0 }
         category_stats = {}
+        tag_stats = {}
 
         type_stat = { FILE: 0,
                       DIRECTORY: 0,
@@ -40,6 +41,10 @@ class DicozorusStats:
                 category_stats[entry.category] = 1
             else:
                 category_stats[entry.category] +=1
+
+            entry_tags = [tag for tag in entry.taglist if tag] or [""]
+            for tag in set(entry_tags):
+                tag_stats[tag] = tag_stats.get(tag, 0) + 1
         
         logger.info("Total count: %d", total_count)
 
@@ -63,11 +68,20 @@ class DicozorusStats:
             print("\t{}: {}".format(key, value))
 
 
-        # Print category from highest count to lowest
-        logger.info("Entry count by category:")        
-        for category in sorted(category_stats, key=category_stats.get, reverse=True):
-            if category:
-                print("\t{}: {}".format(category, category_stats[category]))
-            else:
-                print("\tUNCATEGORIZED: {}".format(category_stats[category]))
+        if self.list_categories:
+            # Print category from highest count to lowest
+            logger.info("Entry count by category:")
+            for category in sorted(category_stats, key=category_stats.get, reverse=True):
+                if category:
+                    print("\t{}: {}".format(category, category_stats[category]))
+                else:
+                    print("\tUNCATEGORIZED: {}".format(category_stats[category]))
 
+        if self.list_tags:
+            # Print tags from highest count to lowest
+            logger.info("Entry count by tag:")
+            for tag in sorted(tag_stats, key=tag_stats.get, reverse=True):
+                if tag:
+                    print("\t{}: {}".format(tag, tag_stats[tag]))
+                else:
+                    print("\tUNTAGGED: {}".format(tag_stats[tag]))

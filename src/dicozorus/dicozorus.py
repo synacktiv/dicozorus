@@ -141,6 +141,10 @@ def get_dicozorus_parser():
     # STATS command parser
     parser_stats = subparsers.add_parser('stats',
             help='Show stats about the dicozorus database.')
+    parser_stats.add_argument('-C', '--list-categories', action='store_true',
+            help='Also show the entry count by category')
+    parser_stats.add_argument('-T', '--list-tags', action='store_true',
+            help='Also show the entry count by tag')
     parser_stats.set_defaults(func=stats)
 
     # CHECK command parser
