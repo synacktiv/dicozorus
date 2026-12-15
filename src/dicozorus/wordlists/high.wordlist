@@ -677,6 +677,7 @@
 ## }}}
 ## {{{ AUTH_BYPASS
 "Admin/Admin.aspx","HIGH","1","AUTH_BYPASS","CSHARP","https://nvd.nist.gov/vuln/detail/CVE-2024-26331"
+"parse/users","LOW","1","KNOWN_APP","JAVASCRIPT","https://nvd.nist.gov/vuln/detail/CVE-2026-32248"
 "agents","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2026-44338"
 "albatross/saml/idpSelection","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2020-4427"
 "api/config","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2020-26214"
@@ -684,6 +685,7 @@
 "api/get_device_details","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2021-35336"
 "api/global/template/definitions","HIGH","1","AUTH_BYPASS","JAVASCRIPT","https://nvd.nist.gov/vuln/detail/CVE-2026-41428"
 "api/install","HIGH","1","AUTH_BYPASS","","https://github.com/advisories/GHSA-mxqh-q9h6-v8pq"
+"api/runscript","HIGH","1","AUTH_BYPASS","JAVASCRIPT","https://nvd.nist.gov/vuln/detail/CVE-2025-69985"
 "api/scim/v2/Users","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2025-4210"
 "api/settings/values","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2020-27866"
 "api/snapshots","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2021-27358"
@@ -695,6 +697,7 @@
 "api/v1/auto_login","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/cve-2026-9103"
 "api/v1/configs","HIGH","1","AUTH_BYPASS","JAVA","https://nvd.nist.gov/vuln/detail/CVE-2026-49869"
 "Api/v1/credentials","HIGH","1","AUTH_BYPASS","","https://www.exploit-db.com/exploits/52001"
+"api/v1/database/export","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2026-77295"
 "appGet.cgi","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/CVE-2021-32030"
 "app/rest/server","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/cve-2024-23917"
 "apps/zxtm/login.cgi","HIGH","1","AUTH_BYPASS","","https://nvd.nist.gov/vuln/detail/cve-2024-7593"
