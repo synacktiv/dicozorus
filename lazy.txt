@@ -57,6 +57,7 @@ admin/ajax.php
 api/jolokia/
 api/pull
 api/push
+api/runscript
 api/users
 api/v2/helpdesk/discover
 app/options.py
@@ -164,7 +165,6 @@ api/ping/
 api/query
 api/remote
 api/reportserver/report
-api/runscript
 api/screenshot
 api/setup/validate
 api/smartfilters/testexecutions
@@ -865,6 +865,7 @@ api/v1/auto_login
 api/v1/components
 api/v1/configs
 api/v1/confup
+api/v1/database/export
 api/v1/init_consts
 api/v1/ndconfig
 api/v1/openai-assistants-file
@@ -1519,12 +1520,16 @@ ajax/apps/manifests
 ajax/calendar.php
 ansible.cfg
 api/.env
+api/app-images/logo
+api/auth/remotefacilityuser
 api/devices
 api/get-organizations
 api/logout
 api/module
 api/notifications/test-webhook
 api/plugins
+api/public/info/
+api/public/stream
 api/remotefollow
 api/set-password
 api/templates/fetch
@@ -1716,6 +1721,7 @@ proxy.stream
 prscipfil.htm
 public/config.js
 public/error.jsp
+public/stream
 pubspec.yaml
 pyproject.toml
 r2w/signIn.do
@@ -1751,6 +1757,8 @@ superadmincreate.php
 svnserve.conf
 swarm.cgi
 sync/dropbox/download
+syncope-console/login
+syncope-enduser/
 system_certmanager.php
 tabella.php
 tablednd/server/ajaxTest.php
@@ -2445,6 +2453,7 @@ a_domlog.nsf
 access/accounts
 achievo/
 acp/acp.php
+actions/graphql/api
 actuator/gateway/routes
 actuator/hystrix.stream
 actuator/routes
@@ -2467,6 +2476,7 @@ api/agents
 api/backup
 api/liferay
 api/moduleInformation
+api/plugins.json
 api/project
 api/scrape/kube-system
 api/setup/backup
@@ -2565,6 +2575,7 @@ concrete5/
 concrete5/index.php/install
 conf/nginx.conf
 config/listremotes
+config/runtime
 config/storage.yml
 console-selfservice/SelfService.do
 contao/
@@ -2589,6 +2600,7 @@ crx/packmgr/index.jsp
 crx/packmgr/service.jsp
 crx/repository/test
 cszcms/admin/login
+cucm-uds/version
 cutePHP/
 cvsweb/
 cxwebclient/Login.aspx
@@ -2666,6 +2678,7 @@ fuelcms/
 fuelflow/index.php
 functions/scripts/find_full_subnets.php
 fusionphp/
+fuxa
 general/userinfo.php?UID=1
 geoserver
 gespage/webapp/login.xhtml
@@ -2843,6 +2856,7 @@ opencart/
 opencms/
 opendocman/
 openemr/
+openidm/info/version
 openmrs/
 opennms/
 opensis/
@@ -2859,6 +2873,8 @@ pages/UI.php
 pages/exec.php
 pagespeed-global-admin/
 panelium/
+parse/health
+parse/users
 php-crud-scripts/
 php-fpm.conf
 php-opcache-status/
@@ -3118,6 +3134,7 @@ wamp/
 wbboard/
 wc-logs
 web/debug/default/view
+web/info.html
 webEdition/index.php
 webalizer/
 webcalendar/
